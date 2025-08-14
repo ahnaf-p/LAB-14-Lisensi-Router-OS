@@ -10,7 +10,7 @@ Kamis 14 Agustus 2025
   **3. Level 3 (WISP CPE)**  
         Lisensi ini dijual terpisah karna biasanya sudah terpasang pada perangkat Mikrotik tertentu yang digunakan sebagai **Customer Premises Equipment (CPE)** atau perangkat station. Dimana perangkat dengan level 3 ini tidak dapat menjadi AP dan hanya bisa menerima sinyal (station).  
   **4. Level 4 (WISP)**  
-        Lisensi yang umum digunakan, untuk router entry-level. DIperuntukan untuk pengguna rumahan yang tidak banyak penggunanya. HArga resmi dari Mikrotik untuk level ini adalah $45.  
+        Lisensi yang umum digunakan, untuk router entry-level. Diperuntukan untuk pengguna rumahan yang tidak banyak penggunanya. Harga resmi dari Mikrotik untuk level ini adalah $45.  
   **5. Level 5 (WISP)**  
         Level 5 ini biasanya sudah melekat pada router mid-range. Dengan user 500 sampai unlimited. Lisensi ini cocok untuk router yang akan digunakan pada jaringan skala menengah hingga atas. Harga resminya adalah $95.  
   **6. Level 6 (Controller)**  
