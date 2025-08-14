@@ -15,6 +15,8 @@ Kamis 14 Agustus 2025
         Level 5 ini biasanya sudah melekat pada router mid-range. Dengan user 500 sampai unlimited. Lisensi ini cocok untuk router yang akan digunakan pada jaringan skala menengah hingga atas. Harga resminya adalah $95.  
   **6. Level 6 (Controller)**  
         Lisensi tertinggi di Mikrotik. Lisensi ini biasanya ada di router high-end Mikrotik seperti seri CCR (Cloud Core Router). Dengan max user unlimited, level 6 dapat digunakan untuk router yang menghandle jaringan skala besar seperti ISP. Harga resminya adalah $250.  
+        Untuk detailnya, bisa lihat gambar dibawah.  
+        ![kotak](kotak.png)  
   
 # Kesimpulan  
   Setiap lisensi memiliki keuntungan yang berbeda-beda. Mulai dari demo 24 jam trial sampai dengan unlimited.  
